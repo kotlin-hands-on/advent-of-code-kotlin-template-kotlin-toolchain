@@ -9,7 +9,7 @@ We offer you a template prepared to use with [Kotlin][kotlin] language within th
 
 > [!IMPORTANT]
 >
-> This is a fork of the main [Advent of Code Kotlin Template][template] repository which uses the [Amper build tool][amper-github].
+> This is a fork of the main [Advent of Code Kotlin Template][template] repository which uses the [Kotlin Toolchain][kotlin-toolchain].
 
 ## Live Streams
 
@@ -35,7 +35,7 @@ You can clone it as soon as the [@actions-user][actions-user] actor pushes the s
 
 > [!WARNING]
 >
-> For Amper IDE support, use the latest EAP version of [IntelliJ IDEA][intellij].
+> For Kotlin Toolchain IDE support, install the [Kotlin Toolchain IDE plugin](https://plugins.jetbrains.com/plugin/31850-kotlin-toolchain).
 
 > [!IMPORTANT]
 >
@@ -62,7 +62,7 @@ After you create a new project based on the current template repository using th
 ```
 .
 ├── README.md               README file
-├── module.yaml             Amper configuration file
+├── module.yaml             Kotlin Toolchain configuration file
 └── src
     ├── Day01.kt            An empty implementation for the first AoC day
     ├── Utils.kt            A set of utility methods shared across your days
@@ -150,7 +150,7 @@ If you are stuck with Kotlin-specific questions or anything related to this temp
 
 [actions-user]: https://github.com/actions-user
 [aoc]: https://adventofcode.com
-[amper-github]: https://github.com/JetBrains/amper
+[kotlin-toolchain]: https://kotlin-toolchain.org/
 [template]: https://github.com/kotlin-hands-on/advent-of-code-kotlin-template
 [docs]: https://kotlinlang.org/docs/home.html
 [docs-project-structure]: https://www.jetbrains.com/help/idea/project-settings-and-structure.html
